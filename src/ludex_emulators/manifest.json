@@ -41,19 +41,19 @@
     },
     "lichii": {
       "name": "Lichii (experimental)",
-      "version": "build-366",
+      "version": "build-731",
       "platform": "linux-x86_64",
       "kind": "appimage",
       "file": "lichii.AppImage",
-      "url": "https://github.com/zortos293/Lichii/releases/download/build-366/lichii-linux-x86_64.AppImage",
-      "size": 129415672,
-      "sha256": "490769b0703ca72e28e3801711c03120222a1c3c5acb4b4a77a23802d715271c",
+      "url": "https://github.com/zortos293/Lichii/releases/download/build-731/lichii-linux-x86_64.AppImage",
+      "size": 135494136,
+      "sha256": "635871eb25a4541b6816df9260545be5ecb0959d5a53e074a9578b33d126208b",
       "launch": [
         "-f",
         "-g",
         "{rom}"
       ],
-      "source": "https://github.com/zortos293/Lichii/releases/tag/build-366"
+      "source": "https://github.com/zortos293/Lichii/releases/tag/build-731"
     }
   }
 }
