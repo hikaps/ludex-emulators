@@ -1,6 +1,6 @@
 # ludex-emulators
 
-A [ludex](https://github.com/hikaps/ludex) plugin that installs pinned emulators and launches your ROMs with them. Targets: PlayStation 2 with PCSX2 and, experimentally, Nintendo Switch with Lichii, both on Linux x86_64.
+A [ludex](https://github.com/hikaps/ludex) plugin that installs pinned emulators and launches your ROMs with them. Targets: PlayStation 2 with PCSX2 and, experimentally, Nintendo Switch and Switch 2 with Lichii, both on Linux x86_64.
 
 Status: v1 feature-complete (install, ROM account, launch); not yet released.
 

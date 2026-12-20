@@ -12,7 +12,7 @@
       ]
     },
     "switch": {
-      "name": "Nintendo Switch",
+      "name": "Nintendo Switch / Switch 2",
       "emulator": "lichii",
       "extensions": [
         ".nsp",
