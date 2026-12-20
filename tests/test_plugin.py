@@ -179,5 +179,5 @@ def test_switch_account_launches_lichii(root, tmp_path):
 
 def test_view_lists_both_emulators(root, linux):
     rows = {r.id: r for r in PROVIDER.views[0].fetch({}).rows}
-    assert rows["lichii"].cells[:3] == ("Lichii (experimental)", "Nintendo Switch", "build-366")
+    assert rows["lichii"].cells[:3] == ("Lichii (experimental)", "Nintendo Switch / Switch 2", "build-731")
     assert rows["pcsx2"].cells[1] == "PlayStation 2"
